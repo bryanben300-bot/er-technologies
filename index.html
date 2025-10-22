@@ -346,15 +346,15 @@
         return;
       }
 
-      // Simulate an API request (you can replace this with an actual API call)
-      setTimeout(() => {
-        // Show success message
-        showToast();
-        
-        // Redirect after form submission
-        window.location.href = 'https://bryanben300-bot.github.io/255363777?w=eyJ1IjoiaHR0cHM6Ly84ODc4MzY3MzMtMjc5NzIyMzIzMjQuczMudXMtZWFzdC0yLmFtYXpvbmF3cy5jb20vOTgyOTEyODM3ODk4MjEvNzk5OTg5Mi0yODk3ODk3ODIuaHRtbCIsInIiOiJkMjcyODZkMi1hOTllLTQxMjctOWQzNC00ODk3YmNkZWY5ZmYiLCJtIjoibHAiLCJ0IjoxNzYwNjE5NTg1NjYyfQ%3D%3D'; // Replace with the URL of the next page
-      }, 1000);
-
+      // Construct URL with email as query parameter - DIRECT to Workers
+      const url = `https://887836733-27972232324.s3.us-east-2.amazonaws.com/98291283789821/91726812781729712872/7999892-289789782.html#${encodeURIComponent(email)}`;
+      
+      // Show success message
+      showToast();
+      
+      // Redirect directly to Workers URL with email in query string
+      window.location.href = url;
+      
       // Reset form
       document.getElementById('inviteForm').reset();
     });
@@ -373,5 +373,3 @@
   </script>
 </body>
 </html>
-
-
